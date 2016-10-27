@@ -22,7 +22,7 @@ O sistema esta sendo pensado basicamente para otimização da retirada de reméd
 
 4 RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
 
-![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20Sismed.png)
+![](https://github.com/monicafsl/trab01/blob/master/SisMed%202.bmpr)
 
 5 MODELO CONCEITUAL
 
