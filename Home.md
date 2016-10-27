@@ -1,4 +1,4 @@
-Welcome to the trab01 wiki!
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20Sismed.png)Welcome to the trab01 wiki!
 
 TRABALHO 01
 
