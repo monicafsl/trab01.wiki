@@ -1,4 +1,4 @@
-![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20Sismed.png)Welcome to the trab01 wiki!
+
 
 TRABALHO 01
 
@@ -22,7 +22,7 @@ O sistema esta sendo pensado basicamente para otimização da retirada de reméd
 
 4 RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
 
-
+![](https://github.com/monicafsl/trab01/blob/master/modelo conceitua Sismed.png)
 Alt text
 
 5 MODELO CONCEITUAL
