@@ -1,4 +1,4 @@
-
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20v02.jpg)
 
 TRABALHO 01
 
