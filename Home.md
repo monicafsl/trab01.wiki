@@ -10,14 +10,13 @@ COMPONENTES
 
 Monica Ferreira Silva Lopes
 
-2. ## **INTRODUÇÃO E MOTIVAÇÃO**
+## 2. INTRODUÇÃO E MOTIVAÇÃO
 
 Este documento contém a especificação do projeto do SisMed , sistema que  permitira o controle e cadastro de medicações e usuários em uma farmácia em unidade de saúde pública por meio eletrônico.
 A motivação partiu do fato que, todo esse processo  hoje e feito de forma manual e uma planilha de Excel impressa que é preenchida pelo funcionário para fins de controle de entrada e saída de medicações perdendo-se assim muito tempo , e não permitindo assim  um controle muito seguro da entrada e saída dessas medicações no estoque da farmácia . Também não há nenhum meio de cadastro de usuários das farmácias das unidade básicas de saúde.
 
 
-3. ** MINI-MUNDO **
-
+## 3. MINI-MUNDO 
 
 Com o avanço da tecnologia hoje em dia,se faz cada vez mais necessário o investindo em softwares para melhorar o desenvolvimento da própria empresa e também para agilizar o trabalho de muitos de seus empregados. Mas ainda há algumas empresas que não se adaptaram a essas tecnologias. Este sistema visa melhorar e agilizar o trabalho da Prefeitura, auxiliando o gerenciamento de controle de remédios a serem distribuídos em suas unidades de saúde.
 
