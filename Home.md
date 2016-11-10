@@ -23,30 +23,31 @@ Com o avanço da tecnologia hoje em dia,se faz cada vez mais necessário o inves
 Hoje esse processo e feito manualmente,tendo como controle dessa retirada somente a entrega da receita medica contendo a quantidade de remédio(s) passado pelo médico da unidade, e que serão utilizados pelo paciente. A falta de controle da entrada e saída nesse período no estoque geral dessas medicações e nítida ,haja vista que o levantamento das medicações que deram entrada e saída na farmácia e feito de forma trimestral , com o fechamento da farmácia da unidade pra que seja inserido os dados em uma planilha de controle em formato de Excel e a baixa e arquivamento das receitas que deram entrada na unidade nesse mesmo período . 
 
 
-4 RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
+## 4 RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
 
-5. MODELO CONCEITUAL  (NOTAÇÃO ENTIDADE RELACIONAMENTO)
+## 5. MODELO CONCEITUAL  (NOTAÇÃO ENTIDADE RELACIONAMENTO)
 
 
 ![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20v02.jpg)
 
 
 
-5.1 Validação do Modelo Conceitual
+## 5.1 Validação do Modelo Conceitual
 
 [Grupo01]: [Ana Rúbia  E Jennifer goncalves]
 [Grupo02]: [Carlos Guilherme E  Douglas ]
 
 
 
-5.2 DECISÕES DE PROJETO
+## 5.2 DECISÕES DE PROJETO
 
 [atributo]: [descrição da decisão]
 
 EXEMPLO:
-a) Campo endereço: em nosso projeto optamos por um campo simples pois o paciente possui somente um endereço no cadastro.
+a) Campo endereço: nesse projeto optei por um campo simples pois o paciente possui somente um endereço no cadastro.
 b) justifique!
-5.3 DESCRIÇÃO DOS DADOS
+
+## 5.3 DESCRIÇÃO DOS DADOS
 
 [objeto]: [descrição do objeto]
 
