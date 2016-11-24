@@ -38,17 +38,103 @@ Hoje esse processo e feito manualmente,tendo como controle dessa retirada soment
 
 ## 5.2 DECISÕES DE PROJETO
 
-[atributo]: [descrição da decisão]
-
 EXEMPLO:
-a) Campo endereço: nesse projeto optei por um campo simples pois o paciente possui somente um endereço no cadastro.
-b) justifique!
+Optei por usar o esquema de herança suportado pelo postegree nas tabelas : administrativo /funcionário, pacientes/dependentes pois poderiam herdar os mesmo atributos.
+Campo endereço: nesse projeto optei por um campo simples pois o paciente possui somente um endereço no cadastro.
+
 
 ## 5.3 DESCRIÇÃO DOS DADOS
 
-[objeto]: [descrição do objeto]
+Tabela Medicações 
 
-EXEMPLO:
-Login: Tabela que armazena as informações relativas ao funcionário que será o usuário padrão do sistema <br>
-Senha :Tabela que armazena a senhas que serão utilizadas para o acesso ao sistema.<br>
-Nome: campo que armazena o nome dos pacientes que  serão cadastrados no sistema.<br>
+N_Nota_fiscal  campo onde será inserido o numero da nota fiscal da medicação.
+Data_chegada   campo onde será inserido a data de chegada da medicação na farmácia da UBS.
+Data_entrada   campo onde será inserido a data de entrada da medicação no estoque da farmácia da UBS.
+Código_Único   campo onde será inserido um código para identificação da medicação na farmácia da UBS.
+
+Tabela Lote 
+
+N_lote _Caixa   campo onde será inserido o numero do lote contido na caixa da medicação.
+N_ Lote_ Remédio   campo onde será inserido o numero do lote contido na cartela da medicação.
+Código_Caixa   campo onde será inserido o numero do código de identificação  contido na caixa da medicação.
+
+Tabela Tipo medicações 
+Paciente  campo onde será inserido o nome do paciente que irá retirar a medicação.
+D_Saída   campo onde será inserido a data da saída da medicação da farmácia da UBS.
+Uso continuo   campo onde será inserido se  a medicação que está sendo retirada e de uso continuo ou não (hiperdia, 
+Diabetes , Asma ,etc).
+Receita    campo onde será inserido a cor da receita (Azul,Verde,Branca,rosa).
+Nome_remédio   campo onde será inserido o nome do remédio que está sendo retirado pelo paciente.
+
+Tabela Enfermeira 
+CRM   campo onde será inserido o número do CRM da Enfermeira de cada área.
+N_funcional   campo onde será inserido o número funcional da enfermeira (Ciape).
+
+Tabela Administrativo 
+
+Chefia_imediata campo onde será inserido, o nome do responsável pelo setor da farmácia 
+N_funcional   campo onde será inserido o número funcional desse responsável (Ciape).
+
+
+Tabela Relatórios 
+
+Mês       campo onde será inserido o mês em que o relatório será gerado.
+Medicação   campo onde será inserido o nome da medicação.
+Data entrada   campo onde será inserido a data da entrada da medicação na farmácia da UBS.
+Quantidade_Estoque   campo onde será inserido a quantidade de medicação que se quer buscar no estoque.
+Data da saída   campo onde será inserido a data da saída da medicação na farmácia da UBS.
+
+
+Tabela Funcionário 
+
+N_funcional    campo onde será inserido o número funcional do funcionário da farmácia(Ciape).
+Nome_funcionário    campo onde será inserido o nome do funcionário da farmácia.
+H_Trabalho   campo onde será inserido o horário de trabalho do funcionário da farmácia.
+Nome_remédio  campo onde será inserido o nome do remédio que o  funcionário da farmácia irá cadastrar no sistema .
+
+
+7 MODELO FÍSICO
+
+
+
+8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
+
+8.1 DETALHAMENTO DAS INFORMAÇÕES
+
+    Detalhamento sobre as informações e processo de obtenção ou geração dos dados.
+    Referenciar todas as fontes referentes a :
+    a) obtenção dos dados
+    b) obtenção de códigos reutilizados
+    c) fontes de estudo para desenvolvimento do projeto
+8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
+
+    a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD
+    b) inclusão das instruções de inserção dos dados nas referidas tabelas
+    c) inclusão das instruções para execução de outros procedimentos necessários
+9 TABELAS E PRINCIPAIS CONSULTAS
+
+9.1 CONSULTAS DAS TABELAS COM TODOS OS DADOS INSERIDOS
+
+9.2 CONSULTAS DAS TABELAS COM FILTROS WHERE
+
+9.3 CONSULTAS QUE USAM OPERADORES LÓGICOS, ARITMÉTICOS E CAMPOS RENOMEADOS
+
+9.4 CONSULTAS QUE USAM OPERADORES LIKE
+
+9.5 ATUALIZAÇÃO E EXCLUSÃO DE DADOS
+
+9.6 CONSULTAS COM JUNÇÃO
+
+9.7 CONSULTAS COM GROUP BY
+
+9.8 CONSULTAS COM LEFT E RIGHT JOIN
+
+9.9 CONSULTAS COM SELF JOIN E VIEW
+
+9.10 SUBCONSULTAS
+
+10 ATUALIZAÇÃO DA DOCUMENTAÇÃO DOS SLIDES
+
+11 DIFICULDADES ENCONTRADAS PELO GRUPO
+
+12 FORMATACAO NO GIT: https://help.github.com/articles/basic-writing-and-formatting-syntax/
