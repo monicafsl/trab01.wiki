@@ -27,16 +27,13 @@ Hoje esse processo e feito manualmente,tendo como controle dessa retirada soment
 
 ## 5. MODELO CONCEITUAL  (NOTAÇÃO ENTIDADE RELACIONAMENTO)
 
-
-![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20v02.jpg)
-
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20v04.jpg)
 
 
 ## 5.1 Validação do Modelo Conceitual
 
-[Grupo01]: [Ana Rúbia  E Jennifer goncalves]
-[Grupo02]: [Carlos Guilherme E  Douglas ]
-
+[Grupo01]: [Ana Rúbia]
+[Grupo02]: [Carlos Guilherme  ] modelo validado
 
 
 ## 5.2 DECISÕES DE PROJETO
