@@ -48,16 +48,16 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 [Tabela Medicações] 
 
-N_Nota_fiscal:  (campo onde será inserido o numero da nota fiscal da medicação.)
-Data_chegada:   (campo onde será inserido a data de chegada da medicação na farmácia da UBS.)
-Data_entrada:   (campo onde será inserido a data de entrada da medicação no estoque da farmácia da UBS.)
-Código_Único:   (campo onde será inserido um código para identificação da medicação na farmácia da UBS.)
+N_Nota_fiscal: (campo onde será inserido o numero da nota fiscal da medicação.)
+Data_chegada:  (campo onde será inserido a data de chegada da medicação na farmácia da UBS.)
+Data_entrada:  (campo onde será inserido a data de entrada da medicação no estoque da farmácia da UBS.)
+Código_Único:  (campo onde será inserido um código para identificação da medicação na farmácia da UBS.)
 
 [Tabela Lote] 
 
-N_lote _Caixa:    (campo onde será inserido o numero do lote contido na caixa da medicação.)
-N_ Lote_ Remédio: (campo onde será inserido o numero do lote contido na cartela da medicação.)
-Código_Caixa:     (campo onde será inserido o numero do código de identificação  contido na caixa da medicação.)
+N_lote _Caixa:   (campo onde será inserido o numero do lote contido na caixa da medicação.)
+N_ Lote_ Remédio:(campo onde será inserido o numero do lote contido na cartela da medicação.)
+Código_Caixa:    (campo onde será inserido o numero do código de identificação  contido na caixa da medicação.)
 
 [Tabela Tipo medicações]
  
@@ -68,33 +68,34 @@ Diabetes , Asma ,etc).)
 Receita :       (campo onde será inserido a cor da receita (Azul,Verde,Branca,rosa).)
 Nome_remédio :  (campo onde será inserido o nome do remédio que está sendo retirado pelo paciente.)
 
+
 [Tabela Enfermeira]
  
 CRM :         (campo onde será inserido o número do CRM da Enfermeira de cada área.)
 N_funcional : (campo onde será inserido o número funcional da enfermeira (Ciape).
 
+
 [Tabela Administrativo]
 
-Chefia_imediata campo onde será inserido, o nome do responsável pelo setor da farmácia 
-N_funcional   campo onde será inserido o número funcional desse responsável (Ciape).
+Chefia_imediata :( campo onde será inserido, o nome do responsável pelo setor da farmácia )
+N_funcional:     ( campo onde será inserido o número funcional desse responsável (Ciape).)
 
 
-Tabela Relatórios 
+[Tabela Relatórios] 
 
-Mês       campo onde será inserido o mês em que o relatório será gerado.
-Medicação   campo onde será inserido o nome da medicação.
-Data entrada   campo onde será inserido a data da entrada da medicação na farmácia da UBS.
-Quantidade_Estoque   campo onde será inserido a quantidade de medicação que se quer buscar no estoque.
-Data da saída   campo onde será inserido a data da saída da medicação na farmácia da UBS.
+Mês:          (campo onde será inserido o mês em que o relatório será gerado.)
+Medicação:    (campo onde será inserido o nome da medicação.)
+Data entrada: (campo onde será inserido a data da entrada da medicação na farmácia da UBS.)
+Quantidade_Estoque:  (campo onde será inserido a quantidade de medicação que se quer buscar no estoque.)
+Data da saída:  (campo onde será inserido a data da saída da medicação na farmácia da UBS.)
 
 
-Tabela Funcionário 
+[Tabela Funcionário]
 
-N_funcional    campo onde será inserido o número funcional do funcionário da farmácia(Ciape).
-Nome_funcionário    campo onde será inserido o nome do funcionário da farmácia.
-H_Trabalho   campo onde será inserido o horário de trabalho do funcionário da farmácia.
-Nome_remédio  campo onde será inserido o nome do remédio que o  funcionário da farmácia irá cadastrar no sistema .
-
+N_funcional :  (campo onde será inserido o número funcional do funcionário da farmácia(Ciape).)
+Nome_funcionário:   (campo onde será inserido o nome do funcionário da farmácia.)
+H_Trabalho:   (campo onde será inserido o horário de trabalho do funcionário da farmácia.)
+Nome_remédio:   (campo onde será inserido o nome do remédio que o  funcionário da farmácia irá cadastrar no sistema .)
 
 7 MODELO FÍSICO
 
