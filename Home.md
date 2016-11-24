@@ -39,8 +39,8 @@ Hoje esse processo e feito manualmente,tendo como controle dessa retirada soment
 
 ## 5.2 DECISÕES DE PROJETO
 
-EXEMPLO:
 Optei por usar o esquema de herança suportado pelo postegree nas tabelas : administrativo /funcionário, pacientes/dependentes pois poderiam herdar os mesmo atributos.
+
 Campo endereço: nesse projeto optei por um campo simples pois o paciente possui somente um endereço no cadastro.
 
 
@@ -49,23 +49,34 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 [Tabela Medicações] 
 
 N_Nota_fiscal: (campo onde será inserido o numero da nota fiscal da medicação.)
+
 Data_chegada:  (campo onde será inserido a data de chegada da medicação na farmácia da UBS.)
+
 Data_entrada:  (campo onde será inserido a data de entrada da medicação no estoque da farmácia da UBS.)
+
 Código_Único:  (campo onde será inserido um código para identificação da medicação na farmácia da UBS.)
+
 
 [Tabela Lote] 
 
 N_lote _Caixa:   (campo onde será inserido o numero do lote contido na caixa da medicação.)
+
 N_ Lote_ Remédio:(campo onde será inserido o numero do lote contido na cartela da medicação.)
+
 Código_Caixa:    (campo onde será inserido o numero do código de identificação  contido na caixa da medicação.)
+
 
 [Tabela Tipo medicações]
  
 Paciente:       (campo onde será inserido o nome do paciente que irá retirar a medicação.)
+
 D_Saída :       (campo onde será inserido a data da saída da medicação da farmácia da UBS.)
+
 Uso continuo:   (campo onde será inserido se  a medicação que está sendo retirada e de uso continuo ou não (hiperdia, 
 Diabetes , Asma ,etc).)
+
 Receita :       (campo onde será inserido a cor da receita (Azul,Verde,Branca,rosa).)
+
 Nome_remédio :  (campo onde será inserido o nome do remédio que está sendo retirado pelo paciente.)
 
 
@@ -85,6 +96,7 @@ N_funcional:     ( campo onde será inserido o número funcional desse responsá
 
 [Tabela Relatórios] 
 
+
 Mês:           (campo onde será inserido o mês em que o relatório será gerado.)
 
 Medicação:     (campo onde será inserido o nome da medicação.)
@@ -98,14 +110,18 @@ Data da saída:  (campo onde será inserido a data da saída da medicação na f
 
 [Tabela Funcionário]
 
+
 N_funcional :  (campo onde será inserido o número funcional do funcionário da farmácia(Ciape).)
+
 Nome_funcionário:   (campo onde será inserido o nome do funcionário da farmácia.)
+
 H_Trabalho:   (campo onde será inserido o horário de trabalho do funcionário da farmácia.)
+
 Nome_remédio:   (campo onde será inserido o nome do remédio que o  funcionário da farmácia irá cadastrar no sistema .)
 
 7 MODELO FÍSICO
 
-![](file:///C:/Users/20142bsi0100/Desktop/modelo%20fisico%20pgadmin%20%20v04.txt.html)
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20pgadmin%20%20v04.txt)
 
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
