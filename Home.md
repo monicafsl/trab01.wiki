@@ -72,21 +72,27 @@ Nome_remédio :  (campo onde será inserido o nome do remédio que está sendo r
 [Tabela Enfermeira]
  
 CRM :         (campo onde será inserido o número do CRM da Enfermeira de cada área.)
+
 N_funcional : (campo onde será inserido o número funcional da enfermeira (Ciape).
 
 
 [Tabela Administrativo]
 
 Chefia_imediata :( campo onde será inserido, o nome do responsável pelo setor da farmácia )
+
 N_funcional:     ( campo onde será inserido o número funcional desse responsável (Ciape).)
 
 
 [Tabela Relatórios] 
 
-Mês:          (campo onde será inserido o mês em que o relatório será gerado.)
-Medicação:    (campo onde será inserido o nome da medicação.)
-Data entrada: (campo onde será inserido a data da entrada da medicação na farmácia da UBS.)
+Mês:           (campo onde será inserido o mês em que o relatório será gerado.)
+
+Medicação:     (campo onde será inserido o nome da medicação.)
+
+Data entrada:  (campo onde será inserido a data da entrada da medicação na farmácia da UBS.)
+
 Quantidade_Estoque:  (campo onde será inserido a quantidade de medicação que se quer buscar no estoque.)
+
 Data da saída:  (campo onde será inserido a data da saída da medicação na farmácia da UBS.)
 
 
@@ -99,6 +105,7 @@ Nome_remédio:   (campo onde será inserido o nome do remédio que o  funcionár
 
 7 MODELO FÍSICO
 
+![](file:///C:/Users/20142bsi0100/Desktop/modelo%20fisico%20pgadmin%20%20v04.txt.html)
 
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
@@ -106,10 +113,14 @@ Nome_remédio:   (campo onde será inserido o nome do remédio que o  funcionár
 8.1 DETALHAMENTO DAS INFORMAÇÕES
 
     Detalhamento sobre as informações e processo de obtenção ou geração dos dados.
-    Referenciar todas as fontes referentes a :
-    a) obtenção dos dados
+  
+
+Os dados para a formulação e execução desse projeto foram obtidos através de visitas e entrevistas aos funcionários da farmácia da UBS do bairro de carapina e da farmácia central em jacaraipe  , serra-ES .
+
     b) obtenção de códigos reutilizados
-    c) fontes de estudo para desenvolvimento do projeto
+
+As pesquisas  para fundamentação desse projeto foram feitas na internet e livros sobre Banco de Dados. 
+
 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
 
     a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD
