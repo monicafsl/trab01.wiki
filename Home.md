@@ -59,6 +59,7 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20pgadmin%20%20v04.pdf
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
+Os inserts Que foram Ultilizados para os dados foi escolha ficticia  pois não consegui importar as tabelas com o pentaho
 
 8.1 DETALHAMENTO DAS INFORMAÇÕES
 
@@ -79,6 +80,8 @@ As pesquisas  para fundamentação desse projeto foram feitas na internet e livr
 9 TABELAS E PRINCIPAIS CONSULTAS
 
 9.1 CONSULTAS DAS TABELAS COM TODOS OS DADOS INSERIDOS
+
+
 
 9.2 CONSULTAS DAS TABELAS COM FILTROS WHERE
 
