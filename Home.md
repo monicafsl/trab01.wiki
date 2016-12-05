@@ -57,8 +57,7 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 7 MODELO FÍSICO
 
-![](https://github.com/monicafsl/trab01/blob/master/versao%20final.sql%2002.sql)
-
+https://github.com/monicafsl/trab01/blob/master/versao%20final.sql%2002.sql
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
