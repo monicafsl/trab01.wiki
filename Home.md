@@ -57,27 +57,30 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 7 MODELO FÍSICO
 
-https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20pgadmin%20%20v04.pdf
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20final.pdf)
+
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
-Os inserts Que foram Ultilizados para os dados foi escolha ficticia  pois não consegui importar as tabelas com o pentaho
+
+Os inserts Que foram Ultilizados para os dados foi escolha fictícia. Porem os dados ultilizados serão os mesmo recolhidos para fazer o cartão do Sus nas unidades de saúde.
 
 8.1 DETALHAMENTO DAS INFORMAÇÕES
 
     Detalhamento sobre as informações e processo de obtenção ou geração dos dados.
   
+a) Os dados para a criação dos campos das tabelas foram obtidos na unidade básica de  carapina e  na farmácia central em jacaraipe, Serra-ES .
 
-Os dados para a formulação e execução desse projeto foram obtidos através de visitas e entrevistas aos funcionários da farmácia da UBS do bairro de carapina e da farmácia central em jacaraipe  , serra-ES .
+b)Sim , nas tabelas pacientes ,dependentes .
 
-    b) obtenção de códigos reutilizados
-
-As pesquisas  para fundamentação desse projeto foram feitas na internet e livros sobre Banco de Dados. 
+c) As pesquisas  para fundamentação desse projeto foram feitas no site do Governo federal Seção Sus, Entrevistas nas unidades de saúde e livros sobre Banco de Dados. 
 
 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
 
     a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD
     b) inclusão das instruções de inserção dos dados nas referidas tabelas
     c) inclusão das instruções para execução de outros procedimentos necessários
+
+
 9 TABELAS E PRINCIPAIS CONSULTAS
 
 9.1 CONSULTAS DAS TABELAS COM TODOS OS DADOS INSERIDOS
