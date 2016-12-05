@@ -83,11 +83,10 @@ As pesquisas  para fundamentação desse projeto foram feitas na internet e livr
 
 Select*from Pacientes 
 
-https://github.com/monicafsl/trab01/blob/master/Pacientes%201.png
+![](https://github.com/monicafsl/trab01/blob/master/Pacientes%201.png)
 
 Select*from Dependentes
 
-![](https://github.com/monicafsl/trab01/blob/master/tabela%20dependentes.png)
 
 Select*from Remedios 
 
