@@ -32,9 +32,10 @@ O sistema servirá pra automatizar todo esse processo que hoje e feito manualmen
 
 ## 4 RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
 
+
 ## 5. MODELO CONCEITUAL  (NOTAÇÃO ENTIDADE RELACIONAMENTO)
 
-![](https://github.com/monicafsl/trab01/blob/master/modelo%20conceitual%20v04.jpg)
+![](https://github.com/monicafsl/trab01/blob/master/Modelo%20conceitual%20final.png)
 
 
 ## 5.1 Validação do Modelo Conceitual
