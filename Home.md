@@ -81,6 +81,10 @@ As pesquisas  para fundamentação desse projeto foram feitas na internet e livr
 
 9.1 CONSULTAS DAS TABELAS COM TODOS OS DADOS INSERIDOS
 
+Select*from Pacientes 
+
+https://github.com/monicafsl/trab01/blob/master/Pacientes%201.png
+
 Select*from Dependentes
 
 ![](https://github.com/monicafsl/trab01/blob/master/tabela%20dependentes.png)
