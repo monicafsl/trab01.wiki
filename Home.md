@@ -85,6 +85,11 @@ Select*from Dependentes
 
 ![](https://github.com/monicafsl/trab01/blob/master/tabela%20dependentes.png)
 
+
+Select*from Remedios 
+
+![](https://github.com/monicafsl/trab01/blob/master/tabela%20remedios.png)
+
 Select*from Lote
 
 ![](https://github.com/monicafsl/trab01/blob/master/tabela%20lote.png)
