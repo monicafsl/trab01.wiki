@@ -87,6 +87,10 @@ Select*from Pacientes
 
 Select*from Dependentes
 
+![](https://github.com/monicafsl/trab01/blob/master/dependentes%202.png)
+
+Select*from Documentos
+
 
 Select*from Remedios 
 
