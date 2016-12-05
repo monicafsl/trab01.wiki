@@ -91,6 +91,7 @@ Select*from Dependentes
 
 Select*from Documentos
 
+![](https://github.com/monicafsl/trab01/blob/master/tabela%20documentos.png)
 
 Select*from Remedios 
 
