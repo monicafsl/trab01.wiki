@@ -32,7 +32,8 @@ O sistema servirá pra automatizar todo esse processo que hoje e feito manualmen
 
 ## 4 RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
 
-![](https://github.com/monicafsl/trab01/blob/master/SisMed%202.pdf)
+https://github.com/monicafsl/trab01/blob/master/SisMed%202.pdf
+
 
 ## 5. MODELO CONCEITUAL  (NOTAÇÃO ENTIDADE RELACIONAMENTO)
 
