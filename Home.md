@@ -57,13 +57,12 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 Tabela Remédios
 
-Nome_remedio  ( campo onde será inserido o nemo da medicação que está sendo recebida na usb)
-Tipo_remedio 
-N_Nota_fiscal Int,
-Data_chegada Date,
-Data_entrada Date,
-Codigo_Unico Int PRIMARY KEY
-);
+Nome_remedio    ( campo onde será inserido o nemo da medicação que está sendo recebida na usb)
+Tipo_remedio    ( campo onde será inserido o nome da medicação que está sendo retirada pelo paciente na usb)
+N_Nota_fiscal   (campo onde será inserido o número da nota fiscal que acompanha a medicação que está sendo recebida)
+Data_chegada    ( campo onde será inserida a data da chegada da medicação na usb)
+Data_entrada    ( campo onde será inserida a data da entrada da medicação no estoque da usb)
+Codigo_Unico    ( campo onde será inserido o código que ira identificar a medicação do estoque da usb)
 
 CREATE TABLE Lote (
 N_lote_Caixa Int,
