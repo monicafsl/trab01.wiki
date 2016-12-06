@@ -42,8 +42,6 @@ https://github.com/monicafsl/trab01/blob/master/SisMed%202.pdf
 
 ## 5.1 Validação do Modelo Conceitual
 
-[Grupo01]: [Ana Rúbia]
-
 [Grupo02]: [Carlos Guilherme  ] modelo validado
 
 
@@ -55,6 +53,35 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 
 ## 5.3 DESCRIÇÃO DOS DADOS
+
+
+Tabela Remédios
+
+Nome_remedio  ( campo onde será inserido o nemo da medicação que está sendo recebida na usb)
+Tipo_remedio 
+N_Nota_fiscal Int,
+Data_chegada Date,
+Data_entrada Date,
+Codigo_Unico Int PRIMARY KEY
+);
+
+CREATE TABLE Lote (
+N_lote_Caixa Int,
+N_Lote_Remedio Int,
+Codigo_Caixa Int PRIMARY KEY
+);
+
+CREATE TABLE Tipo_medicações (
+Nome_Paciente Varchar(200),
+D_Saida Date,
+Uso_continuo Char,
+Tipo_Receita Char,
+Nome_remedio Varchar(200) PRIMARY KEY
+);
+
+CREATE TABLE Enfermeira (
+CRM VARCHAR(10) PRIMARY KEY,
+N_funcional VARCHAR(10)
 
 
 7 MODELO FÍSICO
