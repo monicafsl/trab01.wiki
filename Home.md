@@ -57,11 +57,11 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 7 MODELO FÍSICO
 
-https://github.com/monicafsl/trab01/blob/master/versao%20final.sql%2002.sql
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20pgadmin%20%20v04.txt.html)
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
-Os inserts Que foram Ultilizados para os dados foi escolha fictícia. Porem os dados ultilizados serão os mesmo recolhidos para fazer o cartão do Sus nas unidades de saúde.
+Os inserts Que foram Utilizados para os dados foi escolha fictícia. Porem os dados ultilizados serão os mesmo recolhidos para fazer o cartão do Sus nas unidades de saúde.
 
 8.1 DETALHAMENTO DAS INFORMAÇÕES
 
