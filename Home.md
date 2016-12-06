@@ -57,7 +57,7 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 7 MODELO FÍSICO
 
-![](https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20pgadmin%20%20v04.txt.html)
+![](https://github.com/monicafsl/trab01/blob/master/modelo%20fisico%20pgadmin%20%20v04.txt)
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
