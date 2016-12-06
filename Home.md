@@ -55,32 +55,30 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 ## 5.3 DESCRIÇÃO DOS DADOS
 
 
-Tabela Remédios
+[Tabela Remédios]
 
-Nome_remedio    ( campo onde será inserido o nemo da medicação que está sendo recebida na usb)
-Tipo_remedio    ( campo onde será inserido o nome da medicação que está sendo retirada pelo paciente na usb)
-N_Nota_fiscal   (campo onde será inserido o número da nota fiscal que acompanha a medicação que está sendo recebida)
-Data_chegada    ( campo onde será inserida a data da chegada da medicação na usb)
-Data_entrada    ( campo onde será inserida a data da entrada da medicação no estoque da usb)
-Codigo_Unico    ( campo onde será inserido o código que ira identificar a medicação do estoque da usb)
+[Nome_remédio]    [campo onde será inserido o nome da medicação que está sendo recebida na usb]
+[Tipo_remédio]    [campo onde será inserido o nome da medicação que está sendo retirada pelo paciente na usb]
+[N_Nota_fiscal]   [campo onde será inserido o número da nota fiscal que acompanha a medicação que está sendo recebida]
+[Data_chegada]    [campo onde será inserida a data da chegada da medicação na usb]
+[Data_entrada]    [campo onde será inserida a data da entrada da medicação no estoque da usb]
+[Código_Único]    [campo onde será inserido o código que ira identificar a medicação do estoque da usb]
 
-CREATE TABLE Lote (
-N_lote_Caixa Int,
-N_Lote_Remedio Int,
-Codigo_Caixa Int PRIMARY KEY
-);
 
-CREATE TABLE Tipo_medicações (
-Nome_Paciente Varchar(200),
-D_Saida Date,
-Uso_continuo Char,
-Tipo_Receita Char,
-Nome_remedio Varchar(200) PRIMARY KEY
-);
+[Tabela Lote]
 
-CREATE TABLE Enfermeira (
-CRM VARCHAR(10) PRIMARY KEY,
-N_funcional VARCHAR(10)
+[N_lote_Caixa]    [campo onde será inserido o numero do lote da medicação que consta na caixa]
+[N_Lote_Remédio]  [campo onde será inserido o numero do lote que consta nas caixas e cartelas das medicação]
+[Código_Caixa]    [campo onde será inserido o número do código da medicação que consta na caixa medicação]
+
+
+[Tabela Tipo_medicações] 
+
+[Nome_Paciente]   [campo onde será inserido o nome do paciente que está retirando a medicação]
+[D_Saída]         [campo onde será inserido a data da saída da medicação do estoque]
+[Uso_continuo]    [campo onde será inserido o tipo de uso da medicação, ex asma,hiperdia,etc]
+[Tipo_Receita]    [campo onde será inserido o tipo da receita , ex verde, branca, azul vermelha]
+[Nome_remédio]    [campo onde será inserido o nome do remédio que está sendo retirando pelo paciente]
 
 
 7 MODELO FÍSICO
