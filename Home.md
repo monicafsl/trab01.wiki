@@ -57,44 +57,45 @@ Campo endereço: nesse projeto optei por um campo simples pois o paciente possui
 
 [Tabela Remédios]
 
-[Nome_remédio]    [campo onde será inserido o nome da medicação que está sendo recebida na usb]
+[Nome_remédio]      [campo onde será inserido o nome da medicação que está sendo recebida na usb]
 
-[Tipo_remédio]    [campo onde será inserido o nome da medicação que está sendo retirada pelo paciente na usb]
+[Tipo_remédio]      [campo onde será inserido o nome da medicação que está sendo retirada pelo paciente na usb]
 
-[N_Nota_fiscal]   [campo onde será inserido o número da nota fiscal que acompanha a medicação que está sendo recebida]
+[N_Nota_fiscal]     [campo onde será inserido o número da nota fiscal que acompanha a medicação que está sendo recebida]
 
-[Data_chegada]    [campo onde será inserida a data da chegada da medicação na usb]
+[Data_chegada]      [campo onde será inserida a data da chegada da medicação na usb]
 
-[Data_entrada]    [campo onde será inserida a data da entrada da medicação no estoque da usb]
+[Data_entrada]      [campo onde será inserida a data da entrada da medicação no estoque da usb]
 
-[Código_Único]    [campo onde será inserido o código que ira identificar a medicação do estoque da usb]
+[Código_Único]      [campo onde será inserido o código que ira identificar a medicação do estoque da usb]
 
 
 [Tabela Lote]
 
-[N_lote_Caixa]    [campo onde será inserido o numero do lote da medicação que consta na caixa]
+[N_lote_Caixa]      [campo onde será inserido o numero do lote da medicação que consta na caixa]
 
-[N_Lote_Remédio]  [campo onde será inserido o numero do lote que consta nas caixas e cartelas das medicação]
+[N_Lote_Remédio]    [campo onde será inserido o numero do lote que consta nas caixas e cartelas das medicação]
 
-[Código_Caixa]    [campo onde será inserido o número do código da medicação que consta na caixa medicação]
+[Código_Caixa]      [campo onde será inserido o número do código da medicação que consta na caixa medicação]
 
 
 [Tabela Tipo_medicações] 
 
-[Nome_Paciente]   [campo onde será inserido o nome do paciente que está retirando a medicação]
+[Nome_Paciente]     [campo onde será inserido o nome do paciente que está retirando a medicação]
 
-[D_Saída]         [campo onde será inserido a data da saída da medicação do estoque]
+[D_Saída]           [campo onde será inserido a data da saída da medicação do estoque]
 
-[Uso_continuo]    [campo onde será inserido o tipo de uso da medicação, ex asma,hiperdia,etc]
+[Uso_continuo]      [campo onde será inserido o tipo de uso da medicação, ex asma,hiperdia,etc]
 
-[Tipo_Receita]    [campo onde será inserido o tipo da receita , ex verde, branca, azul vermelha]
+[Tipo_Receita]      [campo onde será inserido o tipo da receita , ex verde, branca, azul vermelha]
 
-[Nome_remédio]    [campo onde será inserido o nome do remédio que está sendo retirando pelo paciente]
+[Nome_remédio]      [campo onde será inserido o nome do remédio que está sendo retirando pelo paciente]
 
 
 7 MODELO FÍSICO
 
 https://github.com/monicafsl/trab01/blob/master/versao%20final.sql%2002.sql
+
 
 8 INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
@@ -109,6 +110,8 @@ a) Os dados para a criação dos campos das tabelas foram obtidos na unidade bá
 b)Sim , nas tabelas pacientes ,dependentes .
 
 c) As pesquisas  para fundamentação desse projeto foram feitas no site do Governo federal Seção Sus, Entrevistas nas unidades de saúde e livros sobre Banco de Dados. 
+
+
 
 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
 
@@ -164,5 +167,7 @@ Select*from Lote
 10 ATUALIZAÇÃO DA DOCUMENTAÇÃO DOS SLIDES
 
 11 DIFICULDADES ENCONTRADAS PELO GRUPO
+
+superar a mim mesma ....
 
 12 FORMATACAO NO GIT: https://help.github.com/articles/basic-writing-and-formatting-syntax/
