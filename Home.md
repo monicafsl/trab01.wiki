@@ -8,7 +8,7 @@ Trabalho desenvolvido durante a disciplina de BD
 
 COMPONENTES 
 
-Monica Ferreira Silva Lopes
+Monica Ferreira Silva Lopes [ferreirasilavlopes@gmail.com]
 
 ## 2. INTRODUÇÃO 
 
